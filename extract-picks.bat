@@ -6,3 +6,4 @@ set "PICKS_SOURCE=%~2"
 set "result=%errorlevel%"
 if not defined PICKS_SOURCE pause
 exit /b %result%
+//done
